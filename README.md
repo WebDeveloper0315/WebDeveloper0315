@@ -109,6 +109,8 @@ motto:     "I will give you only true heart."
 <a href="https://codepen.io/WebDeveloper0315"><img src="https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white" alt="codepen" /></a>
 <a href="https://www.kaggle.com/blackghost1503"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="kaggle" /></a>
 <a href="mailto:blackghost1503@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="gmail" /></a>
+<a href="https://t.me/johnbradford9999"><img src="https://img.shields.io/badge/Telegram-@johnbradford9999-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="telegram" /></a>
+<img src="https://img.shields.io/badge/Discord-blackghost1503__66252-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="discord" />
 
 <br/><br/>
 
